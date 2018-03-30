@@ -1,0 +1,8 @@
+ - Download the dataset from https://data.csail.mit.edu/graphics/fivek/. (The "single archive (~50GB, SHA1)" or "by parts", either is fine)
+ - Extract the data
+ - Open the file `fivek.lrcat`. Lightroom may probably ask you to upgrade. Just click "upgrade" if you are asked to.
+ - 
+ - Select all the photos, and right-click "export"
+ - Choose destination `exposure/data/artists/FiveK/`
+ - 
+ - Execute `fivek.py` and you will get the augmented image pack at `data/fivek_dataset/sup_batched%daug_daylight`
