@@ -11,7 +11,7 @@
    - `Image Format`=`TIFF`, `Bit Depth`=`16 bit/component` (input images have to be RAW). `Compression`=`None`. `Color Space`=`ProPhoto RGB`.
    - `Image Sizing`: `Resize to Fit`=`Long Edge`. Click `Don't Enlarge`. Fill in `500` `pixels`. `Resolution` doesn't matter since it is not the actual image resolution in pixels.
    - Finally, click `Export`.
- - You can compare the first exported image (`0001.tif`) with [this image](https://github.com/yuanming-hu/exposure_models/releases/download/v0.0.1/0001.tif). If you have done the previous steps correctly, you should get an identical image.
+ - You can compare the first exported image (`0001.tif`) with [this image](https://github.com/yuanming-hu/exposure_models/releases/download/v0.0.1/0001.tif). If you have done the previous steps correctly, you should get an identical image. Or, you can simply download the exported image pack [Part I](https://github.com/yuanming-hu/exposure_models/releases/download/v0.0.1/FiveK_Lightroom_Export_InputDayLight.7z.001) [Part II](https://github.com/yuanming-hu/exposure_models/releases/download/v0.0.1/FiveK_Lightroom_Export_InputDayLight.7z.002).
  - Execute `fivek.py` and you will get the augmented image pack at `exposure/data/fivek_dataset/sup_batched80aug_daylight` in minutes.
 
 # Generating the Training Target Set (Expert C)
